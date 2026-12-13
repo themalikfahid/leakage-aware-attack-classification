@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+scikit-learn>=1.4
+shap
+matplotlib
+cryptography
+pycryptodome
