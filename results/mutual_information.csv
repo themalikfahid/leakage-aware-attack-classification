@@ -1,0 +1,37 @@
+feature,mutual_info
+num__Anomaly Scores,0.004078948217180134
+num__Destination Port,0.00287394035848898
+cat__browser_Opera,0.0001644752054598131
+cat__browser_Mozilla,0.0001644752054598131
+cat__Packet Type_Control,8.957345299415165e-05
+cat__Packet Type_Data,8.957345299415165e-05
+cat__Action Taken_Blocked,8.381856646494379e-05
+cat__Action Taken_Logged,6.538452763366065e-05
+num__has_alert,6.534588227308236e-05
+cat__Traffic Type_FTP,6.014330529849343e-05
+cat__Network Segment_Segment A,5.774397367636075e-05
+cat__Traffic Type_DNS,5.542877374140054e-05
+cat__Network Segment_Segment B,5.491673778112993e-05
+num__has_proxy,4.9243891139250096e-05
+cat__Log Source_Server,4.31827180121247e-05
+cat__Log Source_Firewall,4.31827180121247e-05
+cat__Action Taken_Ignored,3.2362921056516836e-05
+num__has_ids_alert,1.8531073822491972e-05
+cat__Network Segment_Segment C,1.6595190776375057e-05
+num__malware_ioc,1.5601404281806452e-05
+cat__Traffic Type_HTTP,1.5343825029351388e-05
+cat__Protocol_ICMP,1.4730548130448273e-05
+cat__Protocol_UDP,1.4620785741659148e-05
+cat__Severity Level_High,1.2646115649744827e-05
+cat__Protocol_TCP,1.2164855462570845e-05
+num__has_firewall_log,1.1764818708182023e-05
+cat__Severity Level_Medium,9.146841451396215e-06
+cat__Severity Level_Low,6.492778456074211e-06
+cat__Attack Signature_Known Pattern B,5.889098199374221e-06
+cat__Attack Signature_Known Pattern A,5.889098199374221e-06
+num__Source Port,0.0
+num__Packet Length,0.0
+num__hour,0.0
+num__dayofweek,0.0
+num__month,0.0
+num__year,0.0

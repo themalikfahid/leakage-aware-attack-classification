@@ -1,0 +1,178 @@
+{
+  "split": {
+    "train": 28000,
+    "validation": 6000,
+    "test": 6000
+  },
+  "class_counts": {
+    "DDoS": 13428,
+    "Malware": 13307,
+    "Intrusion": 13265
+  },
+  "missing": {
+    "Malware Indicators": 20000,
+    "Alerts/Warnings": 20067,
+    "Proxy Information": 19851,
+    "Firewall Logs": 19961,
+    "IDS/IPS Alerts": 20050
+  },
+  "best": {
+    "feature_set": "Expanded",
+    "model": "Logistic Regression",
+    "cv_macro_f1": 0.3367294352121774,
+    "val_macro_f1": 0.3405493749748998,
+    "test_accuracy": 0.3383333333333333,
+    "test_macro_f1": 0.3375574624740505,
+    "ci_low": 0.32475880923589273,
+    "ci_high": 0.34919130471800836,
+    "train_seconds": 1.675065558,
+    "infer_ms_per_record": 0.0012400449999982281
+  },
+  "classification_report": {
+    "DDoS": {
+      "precision": 0.3379247015610652,
+      "recall": 0.365441906653426,
+      "f1-score": 0.3511450381679389,
+      "support": 2014.0
+    },
+    "Intrusion": {
+      "precision": 0.3524441762220881,
+      "recall": 0.29346733668341707,
+      "f1-score": 0.3202632300520976,
+      "support": 1990.0
+    },
+    "Malware": {
+      "precision": 0.3279445727482679,
+      "recall": 0.3557114228456914,
+      "f1-score": 0.34126411920211486,
+      "support": 1996.0
+    },
+    "accuracy": 0.3383333333333333,
+    "macro avg": {
+      "precision": 0.3394378168438071,
+      "recall": 0.33820688872751153,
+      "f1-score": 0.3375574624740505,
+      "support": 6000.0
+    },
+    "weighted avg": {
+      "precision": 0.3394202711385806,
+      "recall": 0.3383333333333333,
+      "f1-score": 0.3376155194335541,
+      "support": 6000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      736,
+      535,
+      743
+    ],
+    [
+      694,
+      584,
+      712
+    ],
+    [
+      748,
+      538,
+      710
+    ]
+  ],
+  "labels": [
+    "DDoS",
+    "Intrusion",
+    "Malware"
+  ],
+  "binomial_test": {
+    "correct": 2030,
+    "n": 6000,
+    "p_value": 0.2094254044677644
+  },
+  "permutation_test": {
+    "scores": [
+      0.3334785635104027,
+      0.32337117112225383,
+      0.3380168718086614,
+      0.32539018587399676,
+      0.3247177560709071,
+      0.33865115571915266,
+      0.33433260183458624,
+      0.3280809260332866,
+      0.32854990586444416,
+      0.33277534718909285,
+      0.3270838705165843,
+      0.33100741909369075,
+      0.34490665560310285,
+      0.33874920902796674,
+      0.3309978904131083,
+      0.33680818623356856,
+      0.33467855605972924,
+      0.32959526271101347,
+      0.3250755606887254,
+      0.3257630528590901
+    ],
+    "p_value": 0.23809523809523808
+  },
+  "feature_selection_curve": [
+    {
+      "k": 2,
+      "test_macro_f1": 0.32451140216056956
+    },
+    {
+      "k": 5,
+      "test_macro_f1": 0.32002026312702253
+    },
+    {
+      "k": 10,
+      "test_macro_f1": 0.3267059535464932
+    },
+    {
+      "k": 15,
+      "test_macro_f1": 0.33018003393402223
+    },
+    {
+      "k": 20,
+      "test_macro_f1": 0.3294402726103298
+    },
+    {
+      "k": 30,
+      "test_macro_f1": 0.33392171866365244
+    },
+    {
+      "k": 36,
+      "test_macro_f1": 0.33197232831094575
+    }
+  ],
+  "best_params": {
+    "Restricted|Logistic Regression": {
+      "clf__C": "1.0"
+    },
+    "Restricted|Random Forest": {
+      "clf__max_depth": "None",
+      "clf__min_samples_leaf": "5",
+      "clf__n_estimators": "200"
+    },
+    "Restricted|Gradient Boosting": {
+      "clf__learning_rate": "0.1",
+      "clf__max_depth": "None"
+    },
+    "Restricted|MLP (neural net)": {
+      "clf__alpha": "0.01"
+    },
+    "Expanded|Logistic Regression": {
+      "clf__C": "0.1"
+    },
+    "Expanded|Random Forest": {
+      "clf__max_depth": "10",
+      "clf__min_samples_leaf": "5",
+      "clf__n_estimators": "200"
+    },
+    "Expanded|Gradient Boosting": {
+      "clf__learning_rate": "0.1",
+      "clf__max_depth": "3"
+    },
+    "Expanded|MLP (neural net)": {
+      "clf__alpha": "0.0001"
+    }
+  }
+}

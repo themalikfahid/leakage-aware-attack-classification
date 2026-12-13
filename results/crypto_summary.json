@@ -1,0 +1,58 @@
+{
+  "dataset_bytes": 17859563,
+  "benchmark": [
+    {
+      "algorithm": "AES-256-GCM",
+      "key_bits": 256,
+      "block_bits": 128,
+      "mode": "GCM (AEAD)",
+      "enc_s": 0.0035253900000000726,
+      "dec_s": 0.003203812999998945,
+      "enc_MBps": 5065.982203387322,
+      "dec_MBps": 5574.4711067736735,
+      "ciphertext_overhead_bytes": 16,
+      "tamper_detected": true
+    },
+    {
+      "algorithm": "DES",
+      "key_bits": 56,
+      "block_bits": 64,
+      "mode": "CBC",
+      "enc_s": 0.6332741490000018,
+      "dec_s": 0.5891105289999956,
+      "enc_MBps": 28.201945442115232,
+      "dec_MBps": 30.316149722050096,
+      "ciphertext_overhead_bytes": 5,
+      "tamper_detected": false
+    },
+    {
+      "algorithm": "3DES (EDE3)",
+      "key_bits": 112,
+      "block_bits": 64,
+      "mode": "CBC",
+      "enc_s": 1.7207559020000076,
+      "dec_s": 1.7505359430000027,
+      "enc_MBps": 10.378905560772514,
+      "dec_MBps": 10.20234007271679,
+      "ciphertext_overhead_bytes": 5,
+      "tamper_detected": false
+    }
+  ],
+  "field_level": {
+    "columns": 7,
+    "cells": 260149,
+    "enc_s": 0.4229094220000036,
+    "dec_s": 0.36956533600002217,
+    "us_per_cell_enc": 1.6256430814648666
+  },
+  "pipeline": {
+    "dataset_decrypt_s": 0.010126406000011912,
+    "train_s": 5.01112262800001,
+    "train_plain_s": 0.5374442810000062,
+    "model_seal_s": 0.0008038169999906586,
+    "model_bytes": 136896,
+    "sealed_bytes": 136912,
+    "model_sha256": "c170311753960e576173dd4ad35c50bc8c8f105567f958f912be1efe7776f53a",
+    "overhead_pct": 0.2181192481486915
+  }
+}
