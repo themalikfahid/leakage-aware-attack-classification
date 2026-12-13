@@ -1,0 +1,4 @@
+*.csv
+!results/*.csv
+__pycache__/
+*.key
